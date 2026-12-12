@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Cinema.Business/Cinema.Business.csproj" />
+  <Project Path="Cinema.DataAccess/Cinema.DataAccess.csproj" />
+  <Project Path="Cinema.Domain/Cinema.Domain.csproj" />
+  <Project Path="WebApplication1/WebApplication1.csproj" />
+</Solution>
